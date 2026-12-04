@@ -22,7 +22,8 @@
 
 ## 特点
 
-- **随从名称**：`大肥魚`
+- **随从名称**：`大肥鱼`（日语版：`大肥魚` / 英语版：`DeepSeek-chan`）
+- **多语言支持（FOMOD 安装器）**：在 MO2 / Vortex 安装时可选择 **日本語 / English / 简体中文**（自动切换随从名称、语音字幕与随从对话选项；语音文件通用）
 - **招募地点**：雪漫城（Whiterun）的 **吉娜莱丝神殿（Temple of Kynareth）** 内
   - 使用原版随从对话系统（招募、等待、解散、物品交换）。
 - **表情、口型同步与眨眼**：已将 VRM 1.0 表情形态键转换为 Skyrim SE 的 HeadPart / FaceGeom `.tri` 变形。
@@ -43,7 +44,7 @@
 
 | 文件 | 必需 / 可选 | 说明 |
 | --- | --- | --- |
-| `DeepSeek_chan_Follower-VRM2Skyrim-0.15.0.zip` | **必需** | 随从 MOD 本体（约 160 MB） |
+| `DeepSeek_chan_Follower-VRM2Skyrim-0.15.1.zip` | **必需** | 随从 MOD 本体（约 160 MB，**内置 FOMOD 多语言安装器：日本語 / English / 简体中文**） |
 | `VRM2Skyrim-Toon-Shader-0.15.0.zip` | 可选 | MToon 卡通渲染着色器补丁（约 60 KB，**仅限 Bottled Shaders 2.0.7**） |
 
 ---
@@ -67,9 +68,10 @@
 
 ### 基础安装（MO2 / Vortex）
 
-1. 在 Mod Organizer 2 或 Vortex 中安装并启用 `DeepSeek_chan_Follower-VRM2Skyrim-0.15.0.zip`。
+1. 在 Mod Organizer 2 或 Vortex 中安装 `DeepSeek_chan_Follower-VRM2Skyrim-0.15.1.zip`，在弹出的 **FOMOD 界面中选择语言（日本語 / English / 简体中文）** 并启用。
+   - 如需手动安装，请将 `common/` 内的全部文件以及对应语言的 `esp/<语言>/DeepSeek_chan_Follower.esp` 复制到 Skyrim 的 `Data/` 目录。
 2. 确认插件列表中已勾选 **`DeepSeek_chan_Follower.esp`**。
-3. 通过 **`skse64_loader.exe`** 启动游戏，前往雪漫城的 **吉娜莱丝神殿** 即可见到 `大肥魚`。
+3. 通过 **`skse64_loader.exe`** 启动游戏，前往雪漫城的 **吉娜莱丝神殿** 即可见到 `大肥鱼`。
 
 ### 启用卡通渲染（可选）
 

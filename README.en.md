@@ -22,8 +22,8 @@ A *Skyrim Special Edition / Anniversary Edition* follower MOD converted from the
 
 ## Features
 
-- **Follower Name**: `DeepSeek-chan` (Japanese: `大肥魚` / Simplified Chinese: `大肥鱼`)
-- **Multi-Language FOMOD Installer**: Choose **Japanese / English / Simplified Chinese** during installation in MO2 or Vortex (switches follower name, subtitles such as `Jing!`, and vanilla follower dialogue choices; voice audio is shared across all languages).
+- **Follower Name**: `DeepSeek-chan` (Japanese: `大肥魚` / Simplified Chinese: `大肥鱼` / Traditional Chinese: `大肥魚`)
+- **Multi-Language FOMOD Installer**: Choose **Japanese / English / Simplified Chinese / Traditional Chinese** during installation in MO2 or Vortex (switches follower name, subtitles such as `Jing!`, and vanilla follower dialogue choices; voice audio is shared across all languages).
 - **Location**: Inside the **Temple of Kynareth** in Whiterun
   - Uses Skyrim's standard follower dialogue (recruit, wait, dismiss, trade inventory).
 - **Facial Expressions, Lip Sync, and Blinking**: Converted from VRM 1.0 shape keys into Skyrim SE HeadPart / FaceGeom `.tri` morphs.
@@ -44,7 +44,7 @@ Download the archives from [GitHub Releases](https://github.com/maha0525/deepsee
 
 | File | Required / Optional | Description |
 | --- | --- | --- |
-| `DeepSeek_chan_Follower-VRM2Skyrim-0.15.1.zip` | **Required** | Main follower MOD archive (~160 MB, **FOMOD multi-language installer: Japanese / English / Simplified Chinese**) |
+| `DeepSeek_chan_Follower-VRM2Skyrim-0.15.2.zip` | **Required** | Main follower MOD archive (~161 MB, **FOMOD multi-language installer: Japanese / English / Simplified Chinese / Traditional Chinese**) |
 | `VRM2Skyrim-Toon-Shader-0.15.0.zip` | Optional | MToon toon shader patch (~60 KB, **Bottled Shaders 2.0.7 only**) |
 
 ---
@@ -68,8 +68,8 @@ Download the archives from [GitHub Releases](https://github.com/maha0525/deepsee
 
 ### Basic Setup (MO2 / Vortex)
 
-1. Install `DeepSeek_chan_Follower-VRM2Skyrim-0.15.1.zip` in Mod Organizer 2 or Vortex, **select your language (Japanese / English / Simplified Chinese) in the FOMOD installer**, and enable the MOD.
-   - For manual installation, copy everything inside `common/` and your chosen `esp/<lang>/DeepSeek_chan_Follower.esp` into your Skyrim `Data/` folder.
+1. Install `DeepSeek_chan_Follower-VRM2Skyrim-0.15.2.zip` in Mod Organizer 2 or Vortex, **select your language (Japanese / English / Simplified Chinese / Traditional Chinese) in the FOMOD installer**, and enable the MOD.
+   - For manual installation, copy everything inside `common/` and your chosen `lang/<lang>/DeepSeek_chan_Follower.esp` into your Skyrim `Data/` folder.
 2. Make sure **`DeepSeek_chan_Follower.esp`** is enabled in your Plugins list.
 3. Launch Skyrim via **`skse64_loader.exe`** and meet `DeepSeek-chan` inside the **Temple of Kynareth** in Whiterun.
 

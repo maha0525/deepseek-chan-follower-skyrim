@@ -22,8 +22,8 @@
 
 ## 特徴
 
-- **名前**：`大肥魚`（English 版：`DeepSeek-chan` / 简体中文版：`大肥鱼`）
-- **多言語対応（FOMOD）**：MO2 / Vortex の導入画面で **日本語 / English / 简体中文** を選択可能（名前・鳴き声字幕・フォロワー会話選択肢が切り替わります。音声は共通です）
+- **名前**：`大肥魚`（English 版：`DeepSeek-chan` / 简体中文版：`大肥鱼` / 繁體中文版：`大肥魚`）
+- **多言語対応（FOMOD）**：MO2 / Vortex の導入画面で **日本語 / English / 简体中文 / 繁體中文** を選択可能（名前・鳴き声字幕・フォロワー会話選択肢が切り替わります。音声は共通です）
 - **出会い場所**：ホワイトランの **キナレス聖堂（Temple of Kynareth）** 内部
   - 通常のフォロワー会話（「ついてきてくれ。力を貸してほしい」）で勧誘・待機・解散・荷物交換ができます。
 - **表情・リップシンク・まばたき**：VRM 1.0 の表情シェイプキーを Skyrim SE の HeadPart / FaceGeom `.tri` モーフに変換済み
@@ -44,7 +44,7 @@
 
 | ファイル | 必須 / 任意 | 内容 |
 | --- | --- | --- |
-| `DeepSeek_chan_Follower-VRM2Skyrim-0.15.1.zip` | **必須** | フォロワー MOD 本体（約 160 MB、**FOMOD 多言語インストーラー対応：日本語 / English / 简体中文**） |
+| `DeepSeek_chan_Follower-VRM2Skyrim-0.15.2.zip` | **必須** | フォロワー MOD 本体（約 161 MB、**FOMOD 多言語インストーラー対応：日本語 / English / 简体中文 / 繁體中文**） |
 | `VRM2Skyrim-Toon-Shader-0.15.0.zip` | 任意 | MToon トゥーン描画用シェーダー（約 60 KB、**Bottled Shaders 2.0.7 専用**） |
 
 ---
@@ -68,8 +68,8 @@
 
 ### 基本導入（MO2 / Vortex 共通）
 
-1. `DeepSeek_chan_Follower-VRM2Skyrim-0.15.1.zip` を Mod Organizer 2 または Vortex でインストールし、表示される **FOMOD 画面で言語（日本語 / English / 简体中文）を選択**して有効化します。
-   - 手動導入する場合は、`common/` の中身と `esp/<言語>/DeepSeek_chan_Follower.esp` を `Data/` フォルダへコピーしてください。
+1. `DeepSeek_chan_Follower-VRM2Skyrim-0.15.2.zip` を Mod Organizer 2 または Vortex でインストールし、表示される **FOMOD 画面で言語（日本語 / English / 简体中文 / 繁體中文）を選択**して有効化します。
+   - 手動導入する場合は、`common/` の中身と `lang/<言語>/DeepSeek_chan_Follower.esp` を `Data/` フォルダへコピーしてください。
 2. プラグイン一覧で **`DeepSeek_chan_Follower.esp`** が有効になっていることを確認します。
 3. **`skse64_loader.exe`** から Skyrim を起動し、ホワイトランの **キナレス聖堂** で `大肥魚` に話しかけます。
 
